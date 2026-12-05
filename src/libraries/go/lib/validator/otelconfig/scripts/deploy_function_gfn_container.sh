@@ -9,7 +9,7 @@ NVCF_BACKEND_INSTANCE_TYPE=ga10g_1.br20_2xlarge
 
 FUNCTION_NAME=byoo-metrics-validating-test-gfn-$(whoami)-$(date '+%H%M%S')
 FUNCTION_WORKLOAD_TYPE="container"
-FUNCTION_CONTAINER_IMAGE="stg.nvcr.io/tadiathdfetp/byoo-test:0.11"
+FUNCTION_CONTAINER_IMAGE="stg.nvcr.io/tadiathdfetp/byoo-test:0.13"
 FUNCTION_INFERENCE_PATH="/byoo"
 FUNCTION_INFERENCE_PORT=8000
 FUNCTION_HEALTH_PATH="/health"

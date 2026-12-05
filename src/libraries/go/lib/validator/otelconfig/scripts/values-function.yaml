@@ -5,7 +5,7 @@ ngcImagePullSecretName: ""
 
 image:
   repository: "stg.nvcr.io/tadiathdfetp/byoo-test"
-  tag: "0.11"
+  tag: "0.13"
   pullPolicy: "IfNotPresent"
 
 byooPort: 8000
